@@ -1,0 +1,46 @@
+<root>
+   <name>Asyntai AI Chatbot</name>
+   <key>asyntai</key>
+   <state>stable</state>
+   <logo>https://raw.githubusercontent.com/asyntai/glpi-ai-chatbot/main/public/pics/logo.png</logo>
+   <description>
+      <short>
+         <en>AI chatbot that gives your GLPI users instant answers before they open a ticket</en>
+      </short>
+      <long>
+         <en>Add an AI chatbot to GLPI. It answers your users around the clock and in their own language, from the website pages, documents and FAQ that you give it, so common requests are solved before a ticket is opened. Show the chatbot on the Self-Service interface, the Standard interface and the login page. Connect in one click with a free Asyntai account: no code to copy and no API key to paste.</en>
+      </long>
+   </description>
+   <homepage>https://asyntai.com/documentation/integrations/glpi/</homepage>
+   <download>https://github.com/asyntai/glpi-ai-chatbot/releases</download>
+   <issues>https://github.com/asyntai/glpi-ai-chatbot/issues</issues>
+   <readme>https://raw.githubusercontent.com/asyntai/glpi-ai-chatbot/main/README.md</readme>
+   <authors>
+      <author>Asyntai</author>
+   </authors>
+   <versions>
+      <version>
+         <num>1.0.0</num>
+         <compatibility>~11.0.0</compatibility>
+         <download_url>https://github.com/asyntai/glpi-ai-chatbot/releases/download/1.0.0/glpi-asyntai-1.0.0.tar.bz2</download_url>
+      </version>
+      <version>
+         <num>1.0.0</num>
+         <compatibility>~10.0.0</compatibility>
+         <download_url>https://github.com/asyntai/glpi-ai-chatbot/releases/download/1.0.0/glpi-asyntai-1.0.0.tar.bz2</download_url>
+      </version>
+   </versions>
+   <langs>
+      <lang>en_GB</lang>
+   </langs>
+   <license>GPL v3+</license>
+   <tags>
+      <en>
+         <tag>chatbot</tag>
+         <tag>AI</tag>
+         <tag>helpdesk</tag>
+         <tag>self-service</tag>
+         <tag>knowledge base</tag>
+      </en>
+   </tags>
+</root>
