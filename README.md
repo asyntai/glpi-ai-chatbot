@@ -15,7 +15,7 @@ This plugin connects GLPI to [Asyntai](https://asyntai.com), an AI chatbot servi
 
 ## Requirements
 
-- GLPI 10.0 or 11.0
+- GLPI 10.0, 11.0 or 12.0
 - A free Asyntai account
 
 ## Installation

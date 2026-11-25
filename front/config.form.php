@@ -49,7 +49,13 @@ if (isset($_POST['asyntai_connect'])) {
         'script_url'    => $script_url,
         'account_email' => $email,
     ]);
-    Session::addMessageAfterRedirect(__('Asyntai is connected. The chatbot is now live.', 'asyntai'));
+    // The admin who connects is on the Standard interface, where the chat is off by default.
+    $config = plugin_asyntai_get_config();
+    if ($config['show_central'] === '0' && $config['show_helpdesk'] === '1') {
+        Session::addMessageAfterRedirect(__('Asyntai is connected. The chatbot is now live on the Self-Service interface. To see it as an administrator, select Standard interface below.', 'asyntai'));
+    } else {
+        Session::addMessageAfterRedirect(__('Asyntai is connected. The chatbot is now live.', 'asyntai'));
+    }
     Html::redirect($self);
 }
 
