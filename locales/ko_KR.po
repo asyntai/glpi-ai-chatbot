@@ -1,0 +1,101 @@
+# Asyntai AI Chatbot for GLPI.
+# Copyright (C) 2026 Asyntai
+# This file is distributed under the same license as the plugin (GPLv3+).
+msgid ""
+msgstr ""
+"Project-Id-Version: Asyntai AI Chatbot\\n"
+"Language: ko_KR\\n"
+"MIME-Version: 1.0\\n"
+"Content-Type: text/plain; charset=UTF-8\\n"
+"Content-Transfer-Encoding: 8bit\\n"
+"Plural-Forms: nplurals=1; plural=0;\\n"
+
+msgid "The connection data is not valid. Please try again."
+msgstr "연결 데이터가 유효하지 않습니다. 다시 시도해 주세요."
+
+msgid "Asyntai is connected. The chatbot is now live on the Self-Service interface. To see it as an administrator, select Standard interface below."
+msgstr "Asyntai가 연결되었습니다. 이제 챗봇이 인터페이스 간소화에서 작동합니다. 관리자로 확인하려면 아래에서 표준 인터페이스를 선택하세요."
+
+msgid "Asyntai is connected. The chatbot is now live."
+msgstr "Asyntai가 연결되었습니다. 이제 챗봇이 작동합니다."
+
+msgid "Settings saved."
+msgstr "설정이 저장되었습니다."
+
+msgid "The Asyntai connection is removed."
+msgstr "Asyntai 연결이 제거되었습니다."
+
+msgid "Asyntai AI Chatbot"
+msgstr "Asyntai AI 챗봇"
+
+msgid "Asyntai is connected. Saving..."
+msgstr "Asyntai가 연결되었습니다. 저장 중..."
+
+msgid "The browser blocked the window. Allow pop-ups or use the link below."
+msgstr "브라우저가 창을 차단했습니다. 팝업을 허용하거나 아래 링크를 사용하세요."
+
+msgid "Status"
+msgstr "상태"
+
+msgid "Connected"
+msgstr "연결됨"
+
+msgid "as %s"
+msgstr "%s(으)로"
+
+msgid "Not connected"
+msgstr "연결되지 않음"
+
+msgid "Asyntai is now enabled"
+msgstr "이제 Asyntai가 활성화되었습니다"
+
+msgid "The AI chatbot answers your users on the GLPI pages you select below. Set up the chatbot, read chat logs and more in the Asyntai panel."
+msgstr "AI 챗봇이 아래에서 선택한 GLPI 페이지에서 사용자에게 답변합니다. Asyntai 패널에서 챗봇 설정, 채팅 기록 확인 등을 할 수 있습니다."
+
+msgid "Open Asyntai Panel"
+msgstr "Asyntai 패널 열기"
+
+msgid "Change how the AI answers"
+msgstr "AI 답변 방식 변경"
+
+msgid "Remove the Asyntai connection?"
+msgstr "Asyntai 연결을 제거하시겠습니까?"
+
+msgid "Reset"
+msgstr "재설정"
+
+msgid "Create a free Asyntai account or sign in to enable the chatbot."
+msgstr "챗봇을 활성화하려면 무료 Asyntai 계정을 만들거나 로그인하세요."
+
+msgid "Get started"
+msgstr "시작하기"
+
+msgid "If the window does not open,"
+msgstr "창이 열리지 않으면"
+
+msgid "open the connect window"
+msgstr "연결 창을 여세요"
+
+msgid "Where to show the chatbot"
+msgstr "챗봇 표시 위치"
+
+msgid "Self-Service interface"
+msgstr "인터페이스 간소화"
+
+msgid "Your users get instant answers before they open a ticket."
+msgstr "사용자는 티켓을 생성하기 전에 즉시 답변을 받습니다."
+
+msgid "Standard interface"
+msgstr "표준 인터페이스"
+
+msgid "Technicians and administrators see the chatbot too."
+msgstr "기술자와 관리자에게도 챗봇이 표시됩니다."
+
+msgid "Login page"
+msgstr "로그인 페이지"
+
+msgid "Visitors can ask questions before they sign in."
+msgstr "방문자는 로그인하기 전에 질문할 수 있습니다."
+
+msgid "Save"
+msgstr "저장"

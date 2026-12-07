@@ -1,0 +1,101 @@
+# Asyntai AI Chatbot for GLPI.
+# Copyright (C) 2026 Asyntai
+# This file is distributed under the same license as the plugin (GPLv3+).
+msgid ""
+msgstr ""
+"Project-Id-Version: Asyntai AI Chatbot\\n"
+"Language: ms_MY\\n"
+"MIME-Version: 1.0\\n"
+"Content-Type: text/plain; charset=UTF-8\\n"
+"Content-Transfer-Encoding: 8bit\\n"
+"Plural-Forms: nplurals=1; plural=0;\\n"
+
+msgid "The connection data is not valid. Please try again."
+msgstr "Data sambungan tidak sah. Sila cuba lagi."
+
+msgid "Asyntai is connected. The chatbot is now live on the Self-Service interface. To see it as an administrator, select Standard interface below."
+msgstr "Asyntai telah disambungkan. Chatbot kini aktif pada Perantara mudah. Untuk melihatnya sebagai pentadbir, pilih Pengantara biasa di bawah."
+
+msgid "Asyntai is connected. The chatbot is now live."
+msgstr "Asyntai telah disambungkan. Chatbot kini aktif."
+
+msgid "Settings saved."
+msgstr "Tetapan disimpan."
+
+msgid "The Asyntai connection is removed."
+msgstr "Sambungan Asyntai telah dibuang."
+
+msgid "Asyntai AI Chatbot"
+msgstr "Asyntai AI Chatbot"
+
+msgid "Asyntai is connected. Saving..."
+msgstr "Asyntai telah disambungkan. Menyimpan..."
+
+msgid "The browser blocked the window. Allow pop-ups or use the link below."
+msgstr "Pelayar menyekat tetingkap. Benarkan tetingkap timbul atau gunakan pautan di bawah."
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Connected"
+msgstr "Disambungkan"
+
+msgid "as %s"
+msgstr "sebagai %s"
+
+msgid "Not connected"
+msgstr "Tidak disambungkan"
+
+msgid "Asyntai is now enabled"
+msgstr "Asyntai kini didayakan"
+
+msgid "The AI chatbot answers your users on the GLPI pages you select below. Set up the chatbot, read chat logs and more in the Asyntai panel."
+msgstr "Chatbot AI menjawab pengguna anda pada halaman GLPI yang anda pilih di bawah. Sediakan chatbot, baca log sembang dan banyak lagi dalam panel Asyntai."
+
+msgid "Open Asyntai Panel"
+msgstr "Buka Panel Asyntai"
+
+msgid "Change how the AI answers"
+msgstr "Ubah cara AI menjawab"
+
+msgid "Remove the Asyntai connection?"
+msgstr "Buang sambungan Asyntai?"
+
+msgid "Reset"
+msgstr "Tetapkan semula"
+
+msgid "Create a free Asyntai account or sign in to enable the chatbot."
+msgstr "Cipta akaun Asyntai percuma atau log masuk untuk mendayakan chatbot."
+
+msgid "Get started"
+msgstr "Mula"
+
+msgid "If the window does not open,"
+msgstr "Jika tetingkap tidak dibuka,"
+
+msgid "open the connect window"
+msgstr "buka tetingkap sambungan"
+
+msgid "Where to show the chatbot"
+msgstr "Tempat untuk memaparkan chatbot"
+
+msgid "Self-Service interface"
+msgstr "Perantara mudah"
+
+msgid "Your users get instant answers before they open a ticket."
+msgstr "Pengguna anda mendapat jawapan segera sebelum membuka tiket."
+
+msgid "Standard interface"
+msgstr "Pengantara biasa"
+
+msgid "Technicians and administrators see the chatbot too."
+msgstr "Juruteknik dan pentadbir juga melihat chatbot."
+
+msgid "Login page"
+msgstr "Halaman log masuk"
+
+msgid "Visitors can ask questions before they sign in."
+msgstr "Pelawat boleh bertanya sebelum log masuk."
+
+msgid "Save"
+msgstr "Simpan"

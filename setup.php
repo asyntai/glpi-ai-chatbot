@@ -28,7 +28,7 @@
  * -------------------------------------------------------------------------
  */
 
-define('PLUGIN_ASYNTAI_VERSION', '1.0.1');
+define('PLUGIN_ASYNTAI_VERSION', '1.0.2');
 define('PLUGIN_ASYNTAI_MIN_GLPI', '10.0.0');
 define('PLUGIN_ASYNTAI_MAX_GLPI', '12.0.99');
 define('PLUGIN_ASYNTAI_DEFAULT_SCRIPT', 'https://asyntai.com/static/js/chat-widget.js');

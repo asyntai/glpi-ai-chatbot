@@ -1,0 +1,101 @@
+# Asyntai AI Chatbot for GLPI.
+# Copyright (C) 2026 Asyntai
+# This file is distributed under the same license as the plugin (GPLv3+).
+msgid ""
+msgstr ""
+"Project-Id-Version: Asyntai AI Chatbot\\n"
+"Language: vi_VN\\n"
+"MIME-Version: 1.0\\n"
+"Content-Type: text/plain; charset=UTF-8\\n"
+"Content-Transfer-Encoding: 8bit\\n"
+"Plural-Forms: nplurals=1; plural=0;\\n"
+
+msgid "The connection data is not valid. Please try again."
+msgstr "Dữ liệu kết nối không hợp lệ. Vui lòng thử lại."
+
+msgid "Asyntai is connected. The chatbot is now live on the Self-Service interface. To see it as an administrator, select Standard interface below."
+msgstr "Asyntai đã được kết nối. Chatbot hiện đã hoạt động trên Giao diện tối giản. Để xem chatbot với vai trò quản trị viên, hãy chọn Giao diện chuẩn bên dưới."
+
+msgid "Asyntai is connected. The chatbot is now live."
+msgstr "Asyntai đã được kết nối. Chatbot hiện đã hoạt động."
+
+msgid "Settings saved."
+msgstr "Đã lưu cài đặt."
+
+msgid "The Asyntai connection is removed."
+msgstr "Đã xóa kết nối Asyntai."
+
+msgid "Asyntai AI Chatbot"
+msgstr "Chatbot AI Asyntai"
+
+msgid "Asyntai is connected. Saving..."
+msgstr "Asyntai đã được kết nối. Đang lưu..."
+
+msgid "The browser blocked the window. Allow pop-ups or use the link below."
+msgstr "Trình duyệt đã chặn cửa sổ. Hãy cho phép cửa sổ bật lên hoặc dùng liên kết bên dưới."
+
+msgid "Status"
+msgstr "Trạng thái"
+
+msgid "Connected"
+msgstr "Đã kết nối"
+
+msgid "as %s"
+msgstr "với tư cách %s"
+
+msgid "Not connected"
+msgstr "Chưa kết nối"
+
+msgid "Asyntai is now enabled"
+msgstr "Asyntai đã được bật"
+
+msgid "The AI chatbot answers your users on the GLPI pages you select below. Set up the chatbot, read chat logs and more in the Asyntai panel."
+msgstr "Chatbot AI trả lời người dùng của bạn trên các trang GLPI bạn chọn bên dưới. Thiết lập chatbot, đọc nhật ký trò chuyện và nhiều hơn nữa trong bảng điều khiển Asyntai."
+
+msgid "Open Asyntai Panel"
+msgstr "Mở bảng điều khiển Asyntai"
+
+msgid "Change how the AI answers"
+msgstr "Thay đổi cách AI trả lời"
+
+msgid "Remove the Asyntai connection?"
+msgstr "Xóa kết nối Asyntai?"
+
+msgid "Reset"
+msgstr "Đặt lại"
+
+msgid "Create a free Asyntai account or sign in to enable the chatbot."
+msgstr "Tạo tài khoản Asyntai miễn phí hoặc đăng nhập để bật chatbot."
+
+msgid "Get started"
+msgstr "Bắt đầu"
+
+msgid "If the window does not open,"
+msgstr "Nếu cửa sổ không mở,"
+
+msgid "open the connect window"
+msgstr "hãy mở cửa sổ kết nối"
+
+msgid "Where to show the chatbot"
+msgstr "Nơi hiển thị chatbot"
+
+msgid "Self-Service interface"
+msgstr "Giao diện tối giản"
+
+msgid "Your users get instant answers before they open a ticket."
+msgstr "Người dùng của bạn nhận được câu trả lời ngay trước khi mở ticket."
+
+msgid "Standard interface"
+msgstr "Giao diện chuẩn"
+
+msgid "Technicians and administrators see the chatbot too."
+msgstr "Kỹ thuật viên và quản trị viên cũng thấy chatbot."
+
+msgid "Login page"
+msgstr "Trang đăng nhập"
+
+msgid "Visitors can ask questions before they sign in."
+msgstr "Khách truy cập có thể đặt câu hỏi trước khi đăng nhập."
+
+msgid "Save"
+msgstr "Lưu"

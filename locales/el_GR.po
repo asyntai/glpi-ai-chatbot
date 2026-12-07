@@ -1,0 +1,101 @@
+# Asyntai AI Chatbot for GLPI.
+# Copyright (C) 2026 Asyntai
+# This file is distributed under the same license as the plugin (GPLv3+).
+msgid ""
+msgstr ""
+"Project-Id-Version: Asyntai AI Chatbot\\n"
+"Language: el_GR\\n"
+"MIME-Version: 1.0\\n"
+"Content-Type: text/plain; charset=UTF-8\\n"
+"Content-Transfer-Encoding: 8bit\\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\\n"
+
+msgid "The connection data is not valid. Please try again."
+msgstr "Τα στοιχεία σύνδεσης δεν είναι έγκυρα. Δοκιμάστε ξανά."
+
+msgid "Asyntai is connected. The chatbot is now live on the Self-Service interface. To see it as an administrator, select Standard interface below."
+msgstr "Το Asyntai συνδέθηκε. Το chatbot είναι πλέον ενεργό στην απλοποιημένη διεπαφή. Για να το δείτε ως διαχειριστής, επιλέξτε Κανονική Διεπαφή παρακάτω."
+
+msgid "Asyntai is connected. The chatbot is now live."
+msgstr "Το Asyntai συνδέθηκε. Το chatbot είναι πλέον ενεργό."
+
+msgid "Settings saved."
+msgstr "Οι ρυθμίσεις αποθηκεύτηκαν."
+
+msgid "The Asyntai connection is removed."
+msgstr "Η σύνδεση με το Asyntai καταργήθηκε."
+
+msgid "Asyntai AI Chatbot"
+msgstr "Asyntai AI chatbot"
+
+msgid "Asyntai is connected. Saving..."
+msgstr "Το Asyntai συνδέθηκε. Αποθήκευση..."
+
+msgid "The browser blocked the window. Allow pop-ups or use the link below."
+msgstr "Το πρόγραμμα περιήγησης απέκλεισε το παράθυρο. Επιτρέψτε τα αναδυόμενα παράθυρα ή χρησιμοποιήστε τον παρακάτω σύνδεσμο."
+
+msgid "Status"
+msgstr "Κατάσταση"
+
+msgid "Connected"
+msgstr "Συνδεδεμένο"
+
+msgid "as %s"
+msgstr "ως %s"
+
+msgid "Not connected"
+msgstr "Μη συνδεδεμένο"
+
+msgid "Asyntai is now enabled"
+msgstr "Το Asyntai είναι πλέον ενεργοποιημένο"
+
+msgid "The AI chatbot answers your users on the GLPI pages you select below. Set up the chatbot, read chat logs and more in the Asyntai panel."
+msgstr "Το AI chatbot απαντά στους χρήστες σας στις σελίδες του GLPI που επιλέγετε παρακάτω. Στον πίνακα του Asyntai μπορείτε να ρυθμίσετε το chatbot, να διαβάσετε το ιστορικό συνομιλιών και πολλά άλλα."
+
+msgid "Open Asyntai Panel"
+msgstr "Άνοιγμα πίνακα Asyntai"
+
+msgid "Change how the AI answers"
+msgstr "Αλλαγή του τρόπου που απαντά το AI"
+
+msgid "Remove the Asyntai connection?"
+msgstr "Κατάργηση της σύνδεσης με το Asyntai;"
+
+msgid "Reset"
+msgstr "Επαναφορά"
+
+msgid "Create a free Asyntai account or sign in to enable the chatbot."
+msgstr "Δημιουργήστε δωρεάν λογαριασμό Asyntai ή συνδεθείτε για να ενεργοποιήσετε το chatbot."
+
+msgid "Get started"
+msgstr "Ξεκινήστε"
+
+msgid "If the window does not open,"
+msgstr "Αν δεν ανοίξει το παράθυρο,"
+
+msgid "open the connect window"
+msgstr "ανοίξτε το παράθυρο σύνδεσης"
+
+msgid "Where to show the chatbot"
+msgstr "Πού θα εμφανίζεται το chatbot"
+
+msgid "Self-Service interface"
+msgstr "Απλοποιημένη διεπαφή"
+
+msgid "Your users get instant answers before they open a ticket."
+msgstr "Οι χρήστες σας λαμβάνουν άμεσες απαντήσεις πριν ανοίξουν αίτημα."
+
+msgid "Standard interface"
+msgstr "Κανονική Διεπαφή"
+
+msgid "Technicians and administrators see the chatbot too."
+msgstr "Το chatbot το βλέπουν και οι τεχνικοί και οι διαχειριστές."
+
+msgid "Login page"
+msgstr "Σελίδα εισόδου"
+
+msgid "Visitors can ask questions before they sign in."
+msgstr "Οι επισκέπτες μπορούν να κάνουν ερωτήσεις πριν συνδεθούν."
+
+msgid "Save"
+msgstr "Αποθήκευσε"

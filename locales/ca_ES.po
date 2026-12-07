@@ -1,0 +1,101 @@
+# Asyntai AI Chatbot for GLPI.
+# Copyright (C) 2026 Asyntai
+# This file is distributed under the same license as the plugin (GPLv3+).
+msgid ""
+msgstr ""
+"Project-Id-Version: Asyntai AI Chatbot\\n"
+"Language: ca_ES\\n"
+"MIME-Version: 1.0\\n"
+"Content-Type: text/plain; charset=UTF-8\\n"
+"Content-Transfer-Encoding: 8bit\\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\\n"
+
+msgid "The connection data is not valid. Please try again."
+msgstr "Les dades de connexió no són vàlides. Torneu-ho a provar."
+
+msgid "Asyntai is connected. The chatbot is now live on the Self-Service interface. To see it as an administrator, select Standard interface below."
+msgstr "Asyntai està connectat. El xatbot ja està actiu a la interfície CAU. Per veure'l com a administrador, seleccioneu Interfície estàndard a continuació."
+
+msgid "Asyntai is connected. The chatbot is now live."
+msgstr "Asyntai està connectat. El xatbot ja està actiu."
+
+msgid "Settings saved."
+msgstr "S'ha desat la configuració."
+
+msgid "The Asyntai connection is removed."
+msgstr "S'ha eliminat la connexió amb Asyntai."
+
+msgid "Asyntai AI Chatbot"
+msgstr "Xatbot d'IA Asyntai"
+
+msgid "Asyntai is connected. Saving..."
+msgstr "Asyntai està connectat. S'està desant..."
+
+msgid "The browser blocked the window. Allow pop-ups or use the link below."
+msgstr "El navegador ha bloquejat la finestra. Permeteu les finestres emergents o feu servir l'enllaç de sota."
+
+msgid "Status"
+msgstr "Estat"
+
+msgid "Connected"
+msgstr "Connectat"
+
+msgid "as %s"
+msgstr "com a %s"
+
+msgid "Not connected"
+msgstr "No connectat"
+
+msgid "Asyntai is now enabled"
+msgstr "Asyntai ja està activat"
+
+msgid "The AI chatbot answers your users on the GLPI pages you select below. Set up the chatbot, read chat logs and more in the Asyntai panel."
+msgstr "El xatbot d'IA respon els vostres usuaris a les pàgines de GLPI que seleccioneu a continuació. Configureu el xatbot, llegiu els registres de xat i molt més al tauler d'Asyntai."
+
+msgid "Open Asyntai Panel"
+msgstr "Obre el tauler d'Asyntai"
+
+msgid "Change how the AI answers"
+msgstr "Canvia com respon la IA"
+
+msgid "Remove the Asyntai connection?"
+msgstr "Voleu eliminar la connexió amb Asyntai?"
+
+msgid "Reset"
+msgstr "Restablir"
+
+msgid "Create a free Asyntai account or sign in to enable the chatbot."
+msgstr "Creeu un compte gratuït d'Asyntai o inicieu la sessió per activar el xatbot."
+
+msgid "Get started"
+msgstr "Comença"
+
+msgid "If the window does not open,"
+msgstr "Si la finestra no s'obre,"
+
+msgid "open the connect window"
+msgstr "obriu la finestra de connexió"
+
+msgid "Where to show the chatbot"
+msgstr "On es mostra el xatbot"
+
+msgid "Self-Service interface"
+msgstr "Interfície CAU (Centre d'Atenció als Usuaris)"
+
+msgid "Your users get instant answers before they open a ticket."
+msgstr "Els vostres usuaris obtenen respostes a l'instant abans d'obrir un tiquet."
+
+msgid "Standard interface"
+msgstr "Interfície estàndard"
+
+msgid "Technicians and administrators see the chatbot too."
+msgstr "Els tècnics i els administradors també veuen el xatbot."
+
+msgid "Login page"
+msgstr "Pàgina d'inici de sessió"
+
+msgid "Visitors can ask questions before they sign in."
+msgstr "Els visitants poden fer preguntes abans d'iniciar la sessió."
+
+msgid "Save"
+msgstr "Desa"

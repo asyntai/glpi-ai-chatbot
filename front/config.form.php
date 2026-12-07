@@ -94,7 +94,9 @@ $e = static function ($value) {
 $admin_js = plugin_asyntai_web_dir() . '/' . plugin_asyntai_public_path('js/admin.js')
     . '?v=' . rawurlencode(PLUGIN_ASYNTAI_VERSION);
 
-echo '<div class="container-lg" id="asyntai-settings" style="max-width:860px;">';
+echo '<div class="container-lg" id="asyntai-settings" style="max-width:860px;"'
+    . ' data-msg-saving="' . $e(__('Asyntai is connected. Saving...', 'asyntai')) . '"'
+    . ' data-msg-popup-blocked="' . $e(__('The browser blocked the window. Allow pop-ups or use the link below.', 'asyntai')) . '">';
 
 // Connection card
 echo '<div class="card mb-3">';

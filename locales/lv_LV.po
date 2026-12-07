@@ -1,0 +1,101 @@
+# Asyntai AI Chatbot for GLPI.
+# Copyright (C) 2026 Asyntai
+# This file is distributed under the same license as the plugin (GPLv3+).
+msgid ""
+msgstr ""
+"Project-Id-Version: Asyntai AI Chatbot\\n"
+"Language: lv_LV\\n"
+"MIME-Version: 1.0\\n"
+"Content-Type: text/plain; charset=UTF-8\\n"
+"Content-Transfer-Encoding: 8bit\\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\\n"
+
+msgid "The connection data is not valid. Please try again."
+msgstr "Savienojuma dati nav derīgi. Lūdzu, mēģiniet vēlreiz."
+
+msgid "Asyntai is connected. The chatbot is now live on the Self-Service interface. To see it as an administrator, select Standard interface below."
+msgstr "Asyntai ir savienots. Tērzēšanas robots tagad darbojas vienkāršotajā saskarnē. Lai to redzētu kā administrators, tālāk izvēlieties Standarta saskarne."
+
+msgid "Asyntai is connected. The chatbot is now live."
+msgstr "Asyntai ir savienots. Tērzēšanas robots tagad darbojas."
+
+msgid "Settings saved."
+msgstr "Iestatījumi saglabāti."
+
+msgid "The Asyntai connection is removed."
+msgstr "Asyntai savienojums ir noņemts."
+
+msgid "Asyntai AI Chatbot"
+msgstr "Asyntai MI tērzēšanas robots"
+
+msgid "Asyntai is connected. Saving..."
+msgstr "Asyntai ir savienots. Saglabā..."
+
+msgid "The browser blocked the window. Allow pop-ups or use the link below."
+msgstr "Pārlūks bloķēja logu. Atļaujiet uznirstošos logus vai izmantojiet tālāk norādīto saiti."
+
+msgid "Status"
+msgstr "Statuss"
+
+msgid "Connected"
+msgstr "Savienots"
+
+msgid "as %s"
+msgstr "kā %s"
+
+msgid "Not connected"
+msgstr "Nav savienots"
+
+msgid "Asyntai is now enabled"
+msgstr "Asyntai tagad ir iespējots"
+
+msgid "The AI chatbot answers your users on the GLPI pages you select below. Set up the chatbot, read chat logs and more in the Asyntai panel."
+msgstr "MI tērzēšanas robots atbild jūsu lietotājiem tālāk izvēlētajās GLPI lapās. Iestatiet tērzēšanas robotu, lasiet sarunu žurnālus un daudz ko citu Asyntai panelī."
+
+msgid "Open Asyntai Panel"
+msgstr "Atvērt Asyntai paneli"
+
+msgid "Change how the AI answers"
+msgstr "Mainīt, kā MI atbild"
+
+msgid "Remove the Asyntai connection?"
+msgstr "Vai noņemt Asyntai savienojumu?"
+
+msgid "Reset"
+msgstr "Atiestate"
+
+msgid "Create a free Asyntai account or sign in to enable the chatbot."
+msgstr "Izveidojiet bezmaksas Asyntai kontu vai pierakstieties, lai iespējotu tērzēšanas robotu."
+
+msgid "Get started"
+msgstr "Sākt"
+
+msgid "If the window does not open,"
+msgstr "Ja logs neatveras,"
+
+msgid "open the connect window"
+msgstr "atveriet savienojuma logu"
+
+msgid "Where to show the chatbot"
+msgstr "Kur rādīt tērzēšanas robotu"
+
+msgid "Self-Service interface"
+msgstr "Vienkāršota saskarne"
+
+msgid "Your users get instant answers before they open a ticket."
+msgstr "Jūsu lietotāji uzreiz saņem atbildes, pirms viņi izveido pieteikumu."
+
+msgid "Standard interface"
+msgstr "Standarta saskarne"
+
+msgid "Technicians and administrators see the chatbot too."
+msgstr "Arī tehniķi un administratori redz tērzēšanas robotu."
+
+msgid "Login page"
+msgstr "Pieteikšanās lapa"
+
+msgid "Visitors can ask questions before they sign in."
+msgstr "Apmeklētāji var uzdot jautājumus pirms pieteikšanās."
+
+msgid "Save"
+msgstr "Saglabāt"

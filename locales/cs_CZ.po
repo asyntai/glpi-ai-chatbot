@@ -1,0 +1,101 @@
+# Asyntai AI Chatbot for GLPI.
+# Copyright (C) 2026 Asyntai
+# This file is distributed under the same license as the plugin (GPLv3+).
+msgid ""
+msgstr ""
+"Project-Id-Version: Asyntai AI Chatbot\\n"
+"Language: cs_CZ\\n"
+"MIME-Version: 1.0\\n"
+"Content-Type: text/plain; charset=UTF-8\\n"
+"Content-Transfer-Encoding: 8bit\\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\\n"
+
+msgid "The connection data is not valid. Please try again."
+msgstr "Údaje o připojení nejsou platné. Zkuste to prosím znovu."
+
+msgid "Asyntai is connected. The chatbot is now live on the Self-Service interface. To see it as an administrator, select Standard interface below."
+msgstr "Asyntai je připojen. Chatbot je nyní aktivní v zjednodušeném rozhraní. Chcete-li ho vidět jako správce, vyberte níže Standardní rozhraní."
+
+msgid "Asyntai is connected. The chatbot is now live."
+msgstr "Asyntai je připojen. Chatbot je nyní aktivní."
+
+msgid "Settings saved."
+msgstr "Nastavení uloženo."
+
+msgid "The Asyntai connection is removed."
+msgstr "Připojení k Asyntai je odebráno."
+
+msgid "Asyntai AI Chatbot"
+msgstr "Asyntai AI chatbot"
+
+msgid "Asyntai is connected. Saving..."
+msgstr "Asyntai je připojen. Ukládání..."
+
+msgid "The browser blocked the window. Allow pop-ups or use the link below."
+msgstr "Prohlížeč zablokoval okno. Povolte vyskakovací okna nebo použijte odkaz níže."
+
+msgid "Status"
+msgstr "Stav"
+
+msgid "Connected"
+msgstr "Připojeno"
+
+msgid "as %s"
+msgstr "jako %s"
+
+msgid "Not connected"
+msgstr "Nepřipojeno"
+
+msgid "Asyntai is now enabled"
+msgstr "Asyntai je nyní zapnutý"
+
+msgid "The AI chatbot answers your users on the GLPI pages you select below. Set up the chatbot, read chat logs and more in the Asyntai panel."
+msgstr "AI chatbot odpovídá vašim uživatelům na stránkách GLPI, které vyberete níže. V panelu Asyntai můžete chatbota nastavit, číst záznamy chatů a další."
+
+msgid "Open Asyntai Panel"
+msgstr "Otevřít panel Asyntai"
+
+msgid "Change how the AI answers"
+msgstr "Změnit, jak AI odpovídá"
+
+msgid "Remove the Asyntai connection?"
+msgstr "Odebrat připojení k Asyntai?"
+
+msgid "Reset"
+msgstr "Reset"
+
+msgid "Create a free Asyntai account or sign in to enable the chatbot."
+msgstr "Vytvořte si bezplatný účet Asyntai nebo se přihlaste a zapněte chatbota."
+
+msgid "Get started"
+msgstr "Začít"
+
+msgid "If the window does not open,"
+msgstr "Pokud se okno neotevře,"
+
+msgid "open the connect window"
+msgstr "otevřete okno pro připojení"
+
+msgid "Where to show the chatbot"
+msgstr "Kde zobrazit chatbota"
+
+msgid "Self-Service interface"
+msgstr "Zjednodušené rozhraní"
+
+msgid "Your users get instant answers before they open a ticket."
+msgstr "Vaši uživatelé dostanou okamžité odpovědi dříve, než vytvoří požadavek."
+
+msgid "Standard interface"
+msgstr "Standardní rozhraní"
+
+msgid "Technicians and administrators see the chatbot too."
+msgstr "Chatbota uvidí také technici a správci."
+
+msgid "Login page"
+msgstr "Přihlašovací stránka"
+
+msgid "Visitors can ask questions before they sign in."
+msgstr "Návštěvníci se mohou ptát ještě před přihlášením."
+
+msgid "Save"
+msgstr "Uložit"

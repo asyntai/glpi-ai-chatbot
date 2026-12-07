@@ -1,0 +1,101 @@
+# Asyntai AI Chatbot for GLPI.
+# Copyright (C) 2026 Asyntai
+# This file is distributed under the same license as the plugin (GPLv3+).
+msgid ""
+msgstr ""
+"Project-Id-Version: Asyntai AI Chatbot\\n"
+"Language: sl_SI\\n"
+"MIME-Version: 1.0\\n"
+"Content-Type: text/plain; charset=UTF-8\\n"
+"Content-Transfer-Encoding: 8bit\\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\\n"
+
+msgid "The connection data is not valid. Please try again."
+msgstr "Podatki za povezavo niso veljavni. Poskusite znova."
+
+msgid "Asyntai is connected. The chatbot is now live on the Self-Service interface. To see it as an administrator, select Standard interface below."
+msgstr "Asyntai je povezan. Klepetalni robot je zdaj aktiven v poenostavljenem vmesniku. Če ga želite videti kot skrbnik, spodaj izberite Navadni vmesnik."
+
+msgid "Asyntai is connected. The chatbot is now live."
+msgstr "Asyntai je povezan. Klepetalni robot je zdaj aktiven."
+
+msgid "Settings saved."
+msgstr "Nastavitve so shranjene."
+
+msgid "The Asyntai connection is removed."
+msgstr "Povezava z Asyntai je odstranjena."
+
+msgid "Asyntai AI Chatbot"
+msgstr "Asyntai UI klepetalni robot"
+
+msgid "Asyntai is connected. Saving..."
+msgstr "Asyntai je povezan. Shranjevanje..."
+
+msgid "The browser blocked the window. Allow pop-ups or use the link below."
+msgstr "Brskalnik je blokiral okno. Dovolite pojavna okna ali uporabite spodnjo povezavo."
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Connected"
+msgstr "Povezano"
+
+msgid "as %s"
+msgstr "kot %s"
+
+msgid "Not connected"
+msgstr "Ni povezano"
+
+msgid "Asyntai is now enabled"
+msgstr "Asyntai je zdaj vklopljen"
+
+msgid "The AI chatbot answers your users on the GLPI pages you select below. Set up the chatbot, read chat logs and more in the Asyntai panel."
+msgstr "UI klepetalni robot odgovarja vašim uporabnikom na straneh GLPI, ki jih izberete spodaj. V nadzorni plošči Asyntai lahko nastavite klepetalni robot, berete dnevnike klepetov in še več."
+
+msgid "Open Asyntai Panel"
+msgstr "Odpri nadzorno ploščo Asyntai"
+
+msgid "Change how the AI answers"
+msgstr "Spremeni, kako UI odgovarja"
+
+msgid "Remove the Asyntai connection?"
+msgstr "Želite odstraniti povezavo z Asyntai?"
+
+msgid "Reset"
+msgstr "Ponastavi"
+
+msgid "Create a free Asyntai account or sign in to enable the chatbot."
+msgstr "Ustvarite brezplačen račun Asyntai ali se prijavite, da vklopite klepetalni robot."
+
+msgid "Get started"
+msgstr "Začnite"
+
+msgid "If the window does not open,"
+msgstr "Če se okno ne odpre,"
+
+msgid "open the connect window"
+msgstr "odprite okno za povezavo"
+
+msgid "Where to show the chatbot"
+msgstr "Kje prikazati klepetalni robot"
+
+msgid "Self-Service interface"
+msgstr "Poenostavljen vmesnik"
+
+msgid "Your users get instant answers before they open a ticket."
+msgstr "Vaši uporabniki dobijo takojšnje odgovore, preden odprejo zahtevek."
+
+msgid "Standard interface"
+msgstr "Navadni vmesnik"
+
+msgid "Technicians and administrators see the chatbot too."
+msgstr "Klepetalni robot vidijo tudi tehniki in skrbniki."
+
+msgid "Login page"
+msgstr "Stran za prijavo"
+
+msgid "Visitors can ask questions before they sign in."
+msgstr "Obiskovalci lahko postavljajo vprašanja, preden se prijavijo."
+
+msgid "Save"
+msgstr "Shrani"

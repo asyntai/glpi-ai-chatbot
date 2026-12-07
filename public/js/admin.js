@@ -12,6 +12,12 @@
   var STATUS_URL = 'https://asyntai.com/connect-status.js';
   var state = null;
 
+  // Translated texts come from data attributes that the settings page sets.
+  function text(name, fallback) {
+    var root = document.getElementById('asyntai-settings');
+    return (root && root.getAttribute('data-msg-' + name)) || fallback;
+  }
+
   function showAlert(message, ok) {
     var el = document.getElementById('asyntai-alert');
     if (!el) return;
@@ -35,7 +41,7 @@
   function save(data) {
     var form = document.getElementById('asyntai-connect-form');
     if (!form) return;
-    showAlert('Asyntai is connected. Saving...', true);
+    showAlert(text('saving', 'Asyntai is connected. Saving...'), true);
     form.elements.site_id.value = data.site_id || '';
     form.elements.script_url.value = data.script_url || '';
     form.elements.account_email.value = data.account_email || '';
@@ -75,7 +81,7 @@
     var pop = window.open(connectUrl(), 'asyntai_connect',
       'toolbar=no,location=no,status=no,menubar=no,scrollbars=yes,resizable=yes,width=' + w + ',height=' + h + ',top=' + y + ',left=' + x);
     if (!pop || pop.closed || typeof pop.closed === 'undefined') {
-      showAlert('The browser blocked the window. Allow pop-ups or use the link below.', false);
+      showAlert(text('popup-blocked', 'The browser blocked the window. Allow pop-ups or use the link below.'), false);
     }
     poll();
   }

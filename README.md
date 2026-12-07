@@ -12,6 +12,7 @@ This plugin connects GLPI to [Asyntai](https://asyntai.com), an AI chatbot servi
 - Answers from your website, documents and FAQ that you add in the Asyntai panel
 - Replies in the language of each user
 - One-click connection: no code to copy, no API key to paste
+- Settings page in 40 languages, in the language of each GLPI user
 
 ## Requirements
 

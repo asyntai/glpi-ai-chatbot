@@ -1,0 +1,101 @@
+# Asyntai AI Chatbot for GLPI.
+# Copyright (C) 2026 Asyntai
+# This file is distributed under the same license as the plugin (GPLv3+).
+msgid ""
+msgstr ""
+"Project-Id-Version: Asyntai AI Chatbot\\n"
+"Language: ja_JP\\n"
+"MIME-Version: 1.0\\n"
+"Content-Type: text/plain; charset=UTF-8\\n"
+"Content-Transfer-Encoding: 8bit\\n"
+"Plural-Forms: nplurals=1; plural=0;\\n"
+
+msgid "The connection data is not valid. Please try again."
+msgstr "接続データが無効です。もう一度お試しください。"
+
+msgid "Asyntai is connected. The chatbot is now live on the Self-Service interface. To see it as an administrator, select Standard interface below."
+msgstr "Asyntai が接続されました。チャットボットはシンプルインターフェースで公開中です。管理者として確認するには、下の標準インターフェースを選択してください。"
+
+msgid "Asyntai is connected. The chatbot is now live."
+msgstr "Asyntai が接続されました。チャットボットは公開中です。"
+
+msgid "Settings saved."
+msgstr "設定を保存しました。"
+
+msgid "The Asyntai connection is removed."
+msgstr "Asyntai の接続を削除しました。"
+
+msgid "Asyntai AI Chatbot"
+msgstr "Asyntai AI チャットボット"
+
+msgid "Asyntai is connected. Saving..."
+msgstr "Asyntai が接続されました。保存しています..."
+
+msgid "The browser blocked the window. Allow pop-ups or use the link below."
+msgstr "ブラウザがウィンドウをブロックしました。ポップアップを許可するか、下のリンクを使用してください。"
+
+msgid "Status"
+msgstr "状態"
+
+msgid "Connected"
+msgstr "接続済み"
+
+msgid "as %s"
+msgstr "%s として"
+
+msgid "Not connected"
+msgstr "未接続"
+
+msgid "Asyntai is now enabled"
+msgstr "Asyntai が有効になりました"
+
+msgid "The AI chatbot answers your users on the GLPI pages you select below. Set up the chatbot, read chat logs and more in the Asyntai panel."
+msgstr "AI チャットボットは、下で選択した GLPI ページでユーザーに回答します。チャットボットの設定、チャットログの確認などは Asyntai パネルで行えます。"
+
+msgid "Open Asyntai Panel"
+msgstr "Asyntai パネルを開く"
+
+msgid "Change how the AI answers"
+msgstr "AI の回答方法を変更"
+
+msgid "Remove the Asyntai connection?"
+msgstr "Asyntai の接続を削除しますか？"
+
+msgid "Reset"
+msgstr "リセット"
+
+msgid "Create a free Asyntai account or sign in to enable the chatbot."
+msgstr "チャットボットを有効にするには、無料の Asyntai アカウントを作成するか、サインインしてください。"
+
+msgid "Get started"
+msgstr "始める"
+
+msgid "If the window does not open,"
+msgstr "ウィンドウが開かない場合は、"
+
+msgid "open the connect window"
+msgstr "接続ウィンドウを開いてください"
+
+msgid "Where to show the chatbot"
+msgstr "チャットボットを表示する場所"
+
+msgid "Self-Service interface"
+msgstr "シンプルインターフェース"
+
+msgid "Your users get instant answers before they open a ticket."
+msgstr "ユーザーはチケットを作成する前にすぐに回答を得られます。"
+
+msgid "Standard interface"
+msgstr "標準インターフェース"
+
+msgid "Technicians and administrators see the chatbot too."
+msgstr "技術者と管理者にもチャットボットが表示されます。"
+
+msgid "Login page"
+msgstr "ログインページ"
+
+msgid "Visitors can ask questions before they sign in."
+msgstr "訪問者はサインイン前に質問できます。"
+
+msgid "Save"
+msgstr "保存"
